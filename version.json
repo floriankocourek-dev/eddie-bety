@@ -1,8 +1,8 @@
 {
-  "version": "1.0.1",
-  "notes": "První verze",
-  "zip": "bundle-1.0.1.zip",
-  "checksum": "ffefec858fcbfb8f665ce0dc57475c59192e27d991aeee5f16dce377e8f97f94",
+  "version": "1.0.2",
+  "notes": "Mapa ukazuje všech 1000 levelů",
+  "zip": "bundle-1.0.2.zip",
+  "checksum": "5bcfcb5149a3a142d7acfa688c3598e28945e61f96f5abb114844263009eeb75",
   "native": "1.0.1",
   "apk": "Eddie-Bety.apk"
 }
