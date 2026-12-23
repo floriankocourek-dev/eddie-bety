@@ -1,8 +1,8 @@
 {
-  "version": "1.0.2",
-  "notes": "Mapa ukazuje všech 1000 levelů",
-  "zip": "bundle-1.0.2.zip",
-  "checksum": "5bcfcb5149a3a142d7acfa688c3598e28945e61f96f5abb114844263009eeb75",
+  "version": "1.0.3",
+  "notes": "Nový DUEL: hrajte proti sobě online!",
+  "zip": "bundle-1.0.3.zip",
+  "checksum": "653d0f69b1fcb0f69e055e407f8fdc38555387b795ebcff14fea1b821f01419c",
   "native": "1.0.1",
   "apk": "Eddie-Bety.apk"
 }
