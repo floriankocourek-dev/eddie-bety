@@ -1,8 +1,9 @@
 {
-  "version": "1.0.4",
-  "notes": "Nově i pro iPhone a iPad!",
-  "zip": "bundle-1.0.4.zip",
-  "checksum": "46f6a43baee697dc5d58a2a0e8e6c8bf86a83898e0862bbc539987dfb2e57e91",
+  "version": "1.0.5",
+  "notes": "Hra umí i německy a duel má nové vtípky!",
+  "notesDe": "Das Spiel kann jetzt auch Deutsch!",
+  "zip": "bundle-1.0.5.zip",
+  "checksum": "a931de652e2d173f7035a12bb350dbbd976cf0290e3c48bdf7c14ce98fd87c32",
   "native": "1.0.1",
   "apk": "Eddie-Bety.apk"
 }
