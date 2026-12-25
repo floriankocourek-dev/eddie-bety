@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="360" viewBox="0 0 120 180"><defs>
+  <linearGradient id="skpenaz" x1="0" x2="1" y1="0" y2="0">
+    <stop offset="0" stop-color="#ae8f78"/>
+    <stop offset="0.35" stop-color="#f3c9ab"/>
+    <stop offset="0.6" stop-color="#f2c6a6"/>
+    <stop offset="1" stop-color="#a58771"/>
+  </linearGradient>
+  <radialGradient id="hlpenaz" cx="0.4" cy="0.3" r="0.7">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </radialGradient></defs>
+  <path d="M27 30 C21 0 99 0 93 30 C97 80 93 130 83 168 C70 182 50 182 37 168 C27 130 23 80 27 30 Z" fill="url(#skpenaz)"/>
+  <ellipse cx="60" cy="38" rx="29" ry="26" fill="#f3cbad" opacity="0.35"/>
+  <path d="M35 70 C56 100 64 120 43 150" stroke="#a98b74" stroke-width="4" fill="none" opacity="0.45"/>
+  
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="360" viewBox="0 0 120 180"><defs>
+  <linearGradient id="skfleury" x1="0" x2="1" y1="0" y2="0">
+    <stop offset="0" stop-color="#b19787"/>
+    <stop offset="0.35" stop-color="#f7d5c0"/>
+    <stop offset="0.6" stop-color="#f6d2bc"/>
+    <stop offset="1" stop-color="#a78f80"/>
+  </linearGradient>
+  <radialGradient id="hlfleury" cx="0.4" cy="0.3" r="0.7">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </radialGradient></defs>
+  <path d="M19.800000000000004 30 C13.800000000000004 0 106.19999999999999 0 100.19999999999999 30 C104.19999999999999 80 100.19999999999999 130 90.19999999999999 168 C70 182 50 182 29.800000000000004 168 C19.800000000000004 130 15.800000000000004 80 19.800000000000004 30 Z" fill="url(#skfleury)"/>
+  <ellipse cx="60" cy="38" rx="36.199999999999996" ry="26" fill="#f7d6c1" opacity="0.35"/>
+  <path d="M27.800000000000004 70 C56 100 64 120 35.800000000000004 150" stroke="#ac9384" stroke-width="4" fill="none" opacity="0.45"/>
+  <g fill="none" stroke="#1d2633" stroke-opacity="0.5" stroke-width="3.5"><path d="M31.800000000000004 60 C60 76 88.19999999999999 70 86.19999999999999 96"/><path d="M33.800000000000004 112 C60 122 84.19999999999999 114 84.19999999999999 138"/><circle cx="60" cy="86" r="8"/></g>
+</svg>

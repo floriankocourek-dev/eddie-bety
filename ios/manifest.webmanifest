@@ -1,0 +1,24 @@
+{
+ "id": "./",
+ "name": "Eddie & Bety: Funky Mánie",
+ "short_name": "Eddie & Bety",
+ "lang": "cs",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#1b0838",
+ "theme_color": "#1b0838",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

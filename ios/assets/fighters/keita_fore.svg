@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="460" viewBox="0 0 120 230"><defs>
+  <linearGradient id="skkeita" x1="0" x2="1" y1="0" y2="0">
+    <stop offset="0" stop-color="#4d301b"/>
+    <stop offset="0.35" stop-color="#744d33"/>
+    <stop offset="0.6" stop-color="#6b4226"/>
+    <stop offset="1" stop-color="#492d1a"/>
+  </linearGradient>
+  <radialGradient id="hlkeita" cx="0.4" cy="0.3" r="0.7">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </radialGradient></defs>
+  <path d="M37.05 12 C33.05 0 86.95 0 82.95 12 C88.95 50 80.95 100 72.95 140 L47.05 140 C39.05 100 31.049999999999997 50 37.05 12 Z" fill="url(#skkeita)"/>
+  <path d="M43.05 40 C60 60 66 90 49.05 120" stroke="#4b2e1b" stroke-width="3" fill="none" opacity="0.4"/>
+  
+  <path d="M28 134 C24 156 26 190 36 210 C52 224 76 224 88 210 C98 190 98 158 92 134 Z" fill="#1a1a1a"/>
+  <rect x="30" y="128" width="60" height="20" rx="6" fill="#ffffff"/>
+  <path d="M36 178 C46 172 74 172 86 178" stroke="#3a3a3a" stroke-width="4" fill="none"/>
+  <path d="M40 192 C52 188 70 188 82 192" stroke="#3a3a3a" stroke-width="3" fill="none"/>
+  <ellipse cx="48" cy="164" rx="8" ry="14" fill="#fff" opacity="0.12"/>
+</svg>

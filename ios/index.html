@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <title>Eddie &amp; Bety: Funky Mánie</title>
+  <style>html,body{touch-action:none;-webkit-user-select:none;user-select:none;background:#1b0838;height:100%;margin:0;padding:0;overflow:hidden}#game{width:100vw;height:100vh}canvas{display:block}</style>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <meta name="robots" content="noindex,nofollow" />
+  <meta name="theme-color" content="#1b0838" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Eddie &amp; Bety" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <style>
+    html, body { position: fixed; inset: 0; overscroll-behavior: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
+    #game { position: fixed; width: auto; height: auto; inset: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+    #gate, #turn { display: none; position: fixed; inset: 0; z-index: 20; overflow: auto; background: linear-gradient(#6a2cff, #ff5fa8); color: #fff; font: 18px/1.5 system-ui, sans-serif; text-align: center; box-sizing: border-box; padding: calc(24px + env(safe-area-inset-top)) 20px 32px; touch-action: pan-y; }
+    #gate img { width: 120px; border-radius: 27px; } #gate h1 { margin: .3em 0; }
+    #gate ol { max-width: 460px; margin: 16px auto; text-align: left; background: #0003; border-radius: 20px; padding: 18px 20px 18px 44px; } #gate li { margin: 8px 0; }
+    #gate svg { width: 22px; height: 22px; vertical-align: -4px; }
+    .gate #gate { display: block; }
+    @media (orientation: landscape) and (max-height: 480px) { html:not(.gate) #turn { display: flex; align-items: center; justify-content: center; font-size: 26px; font-weight: 800; } }
+  </style>
+  <script>
+    window.__ios = true;
+    if (!(navigator.standalone || matchMedia('(display-mode: standalone)').matches || location.search.includes('play'))) { window.__gate = true; document.documentElement.classList.add('gate'); }
+    else if ('serviceWorker' in navigator) { window.__sw = navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }); window.__sw.catch(function () {}); if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () {}); }
+  </script>
+  <script type="module" crossorigin src="./assets/index-BenNNaIc.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D_y8ytMZ.css">
+</head>
+<body>
+  <div id="turn">Otoč telefon na výšku 📱</div>
+  <div id="gate"><img src="apple-touch-icon.png" alt="" /><h1>Eddie &amp; Bety</h1><p><b>iPhone a iPad</b> · iOS 16.4 a novější</p>
+    <ol><li>Otevři tuto stránku v <b>Safari</b>.</li><li>Klepni na <b>Sdílet</b> <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M8 6.5 12 3l4 3.5M7 10H5v11h14V10h-2"/></svg> (na některých iPhonech je pod tlačítkem <b>•••</b>).</li><li>Vyber <b>Přidat na plochu</b>. Když ji nevidíš, sjeď níž nebo klepni na <b>Zobrazit více</b>.</li><li>Klepni na <b>Přidat</b> a spusť hru ikonou s Eddiem.</li></ol>
+    <p>Poprvé spusť hru s internetem, potom funguje i bez něj.</p></div>
+  <div id="game"></div>
+</body>
+</html>

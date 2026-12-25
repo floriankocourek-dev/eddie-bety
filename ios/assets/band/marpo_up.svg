@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="600" viewBox="0 0 160 300"><defs>
+  <linearGradient id="skmarpo" x1="0" x2="1" y1="0" y2="0">
+    <stop offset="0" stop-color="#ac8c75"/>
+    <stop offset="0.35" stop-color="#f0c7a8"/>
+    <stop offset="0.6" stop-color="#efc3a2"/>
+    <stop offset="1" stop-color="#a3856e"/>
+  </linearGradient>
+  <radialGradient id="hlmarpo" cx="0.4" cy="0.3" r="0.7">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </radialGradient><linearGradient id="clmarpo" x1="0" x2="1" y1="0" y2="0">
+    <stop offset="0" stop-color="#0e0e11"/><stop offset="0.4" stop-color="#323235"/>
+    <stop offset="0.7" stop-color="#16161a"/><stop offset="1" stop-color="#0d0d10"/></linearGradient></defs>
+    <path d="M58 284 C50 260 52 200 58 140 C62 100 64 70 66 50 L96 50 C98 80 102 120 104 150 C108 210 108 260 100 284 Z" fill="url(#skmarpo)"/><g fill="none" stroke="#1d2633" stroke-opacity="0.55" stroke-width="3"><path d="M64 120 L98 132 M62 150 L100 160"/><circle cx="82" cy="90" r="8"/><path d="M70 196 C80 204 92 204 100 196"/></g>
+    <path d="M54 284 C50 260 52 240 56 224 L104 224 C108 244 108 266 102 284 Z" fill="url(#clmarpo)"/>
+    <rect x="72" y="14" width="16" height="36" rx="6" fill="#2a2a2e"/>
+    <circle cx="80" cy="15" r="14" fill="#c9c9d2"/>
+    <ellipse cx="80" cy="44" rx="20" ry="18" fill="url(#skmarpo)"/>
+    <path d="M64 40 C72 34 88 34 96 40" stroke="#8f7561" stroke-width="2" fill="none"/>
+  </svg>

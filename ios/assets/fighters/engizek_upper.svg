@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="360" viewBox="0 0 120 180"><defs>
+  <linearGradient id="skengizek" x1="0" x2="1" y1="0" y2="0">
+    <stop offset="0" stop-color="#ad8d75"/>
+    <stop offset="0.35" stop-color="#f1c8a8"/>
+    <stop offset="0.6" stop-color="#f0c4a2"/>
+    <stop offset="1" stop-color="#a3856e"/>
+  </linearGradient>
+  <radialGradient id="hlengizek" cx="0.4" cy="0.3" r="0.7">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </radialGradient></defs>
+  <path d="M24 30 C18 0 102 0 96 30 C100 80 96 130 86 168 C70 182 50 182 34 168 C24 130 20 80 24 30 Z" fill="url(#skengizek)"/>
+  <ellipse cx="60" cy="38" rx="32" ry="26" fill="#f1c9a9" opacity="0.35"/>
+  <path d="M32 70 C56 100 64 120 40 150" stroke="#a88971" stroke-width="4" fill="none" opacity="0.45"/>
+  <g fill="none" stroke="#1d2633" stroke-opacity="0.5" stroke-width="3.5"><path d="M36 60 C60 76 84 70 82 96"/><path d="M38 112 C60 122 80 114 80 138"/><circle cx="60" cy="86" r="8"/></g>
+</svg>

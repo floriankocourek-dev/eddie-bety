@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="360" viewBox="0 0 120 180"><defs>
+  <linearGradient id="skbuchinger" x1="0" x2="1" y1="0" y2="0">
+    <stop offset="0" stop-color="#9c7558"/>
+    <stop offset="0.35" stop-color="#dba882"/>
+    <stop offset="0.6" stop-color="#d9a27a"/>
+    <stop offset="1" stop-color="#946e53"/>
+  </linearGradient>
+  <radialGradient id="hlbuchinger" cx="0.4" cy="0.3" r="0.7">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </radialGradient></defs>
+  <path d="M27 30 C21 0 99 0 93 30 C97 80 93 130 83 168 C70 182 50 182 37 168 C27 130 23 80 27 30 Z" fill="url(#skbuchinger)"/>
+  <ellipse cx="60" cy="38" rx="29" ry="26" fill="#dca985" opacity="0.35"/>
+  <path d="M35 70 C56 100 64 120 43 150" stroke="#987155" stroke-width="4" fill="none" opacity="0.45"/>
+  
+</svg>

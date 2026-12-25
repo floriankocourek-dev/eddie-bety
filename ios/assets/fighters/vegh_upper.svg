@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="360" viewBox="0 0 120 180"><defs>
+  <linearGradient id="skvegh" x1="0" x2="1" y1="0" y2="0">
+    <stop offset="0" stop-color="#9c7358"/>
+    <stop offset="0.35" stop-color="#daa682"/>
+    <stop offset="0.6" stop-color="#d8a07a"/>
+    <stop offset="1" stop-color="#936d53"/>
+  </linearGradient>
+  <radialGradient id="hlvegh" cx="0.4" cy="0.3" r="0.7">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </radialGradient></defs>
+  <path d="M21.599999999999994 30 C15.599999999999994 0 104.4 0 98.4 30 C102.4 80 98.4 130 88.4 168 C70 182 50 182 31.599999999999994 168 C21.599999999999994 130 17.599999999999994 80 21.599999999999994 30 Z" fill="url(#skvegh)"/>
+  <ellipse cx="60" cy="38" rx="34.400000000000006" ry="26" fill="#dba885" opacity="0.35"/>
+  <path d="M29.599999999999994 70 C56 100 64 120 37.599999999999994 150" stroke="#977055" stroke-width="4" fill="none" opacity="0.45"/>
+  
+</svg>

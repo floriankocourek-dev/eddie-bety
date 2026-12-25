@@ -1,8 +1,8 @@
 {
-  "version": "1.0.3",
-  "notes": "Nový DUEL: hrajte proti sobě online!",
-  "zip": "bundle-1.0.3.zip",
-  "checksum": "653d0f69b1fcb0f69e055e407f8fdc38555387b795ebcff14fea1b821f01419c",
+  "version": "1.0.4",
+  "notes": "Nově i pro iPhone a iPad!",
+  "zip": "bundle-1.0.4.zip",
+  "checksum": "46f6a43baee697dc5d58a2a0e8e6c8bf86a83898e0862bbc539987dfb2e57e91",
   "native": "1.0.1",
   "apk": "Eddie-Bety.apk"
 }
